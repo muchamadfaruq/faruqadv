@@ -8,9 +8,10 @@ services:
       - ./index.html:/usr/share/nginx/html/index.html:ro
       - ./CNAME:/usr/share/nginx/html/CNAME:ro
       - ./img:/usr/share/nginx/html/img:ro
+      - ./assets:/usr/share/nginx/html/assets:ro
     restart: unless-stopped
-    networks:
-      - nginx-proxy-manager_default
+#    networks:
+#      - faruqadv_default
 networks:
-  nginx-proxy-manager_default:
+  faruqadv_default:
     external: true
