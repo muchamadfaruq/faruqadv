@@ -1,7 +1,7 @@
 services:
   portofolio:
     image: nginx:alpine
-    container_name: faruqadv_portofolio
+    container_name: faruqadv-portofolio
     volumes:
       - ./index.html:/usr/share/nginx/html/index.html:ro
       - ./CNAME:/usr/share/nginx/html/CNAME:ro
