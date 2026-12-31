@@ -1,17 +1,15 @@
 services:
   portofolio:
     image: nginx:alpine
-    container_name: portofolio
-    ports:
-      - '127.0.0.1:8089:80'
+    container_name: faruqadv_portofolio
     volumes:
       - ./index.html:/usr/share/nginx/html/index.html:ro
       - ./CNAME:/usr/share/nginx/html/CNAME:ro
       - ./img:/usr/share/nginx/html/img:ro
       - ./assets:/usr/share/nginx/html/assets:ro
     restart: unless-stopped
-#    networks:
-#      - faruqadv_default
+    networks:
+      - faruqadv_default
 networks:
   faruqadv_default:
     external: true
